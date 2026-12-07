@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api";
+const API_URL = import.meta.env.VITE_API_URL || "/api";
 
 let refreshPromise = null;
 
@@ -192,5 +192,5 @@ export const getAvatarUrl = (avatarUrl) => {
         return avatarUrl;
     }
 
-    return `http://localhost:5000${avatarUrl}`;
+    return avatarUrl;
 };
